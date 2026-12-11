@@ -1,0 +1,11 @@
+
+Ich habe ein Halbes Breadboard, darauf ein Arduino nano auf c29 - g15. 
+Mit Pins D5 und D6 steuere ich einen Zweikanal Motorentreiber MX1508 an. 
+Zusätzlich habe ich einen NRF24L01 an MISO/MOSI, D7 (CE), D8 (CSN), D13 (SCK) und am 3.3V Pin des Arduino. 
+Mit D3 steuere ich einen Micro Servo an, der mit 5V gespiesen wird.
+
+Tatsächlicher Senderaufbau: 
+ICSP‑5V ist nicht angeschlossen und hat hier keinen verwendbaren Pin. 
+Das Funkmodul ist das NRF24L01 aus der verlinkten Cirkit-Designer-Dokumentation, 
+ohne anschraubbare Antenne; es wird vom 3,3‑V-Pin des Nano versorgt. 
+Bei Prüfungen erfasste Netze nicht ungeprüft mit dem physischen Aufbau gleichsetzen.
